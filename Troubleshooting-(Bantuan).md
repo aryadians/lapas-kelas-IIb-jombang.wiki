@@ -39,6 +39,6 @@ Halaman ini berisi solusi cepat untuk masalah teknis umum yang mungkin terjadi s
 ## 📞 Kontak Tim IT Support
 Jika masalah tidak teratasi dengan langkah di atas, segera hubungi:
 
-* **Kepala Tim IT:** [Nama Anda / IT Staff]
-* **WhatsApp:** 08xx-xxxx-xxxx
-* **Lokasi:** Ruang Server / Administrasi
+* **Kepala Tim IT:** Arya Dian Saputra
+* **WhatsApp:** 083845529777
+* **Lokasi:** Ruang Umum / Administrasi
